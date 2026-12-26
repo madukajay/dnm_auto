@@ -2052,25 +2052,31 @@ const vehicleDefaults = {
     "Vezel HV": [{ 
         label: "e:HEV X HuNT", 
         taxCategory: "hybrid_1300_1500", 
-        taxbase: 3108600, 
+        taxbase: 3039300, 
         capacity: 1496, 
         winningBid: 2500000 
     },{ 
         label: "e:HEV Z", 
         taxCategory: "hybrid_1300_1500", 
-        taxbase: 3268100, 
+        taxbase: 3287900, 
         capacity: 1496, 
         winningBid: 3000000 
     },{
+        label: "e:HEV TRAILSPORT", 
+        taxCategory: "hybrid_1300_1500", 
+        taxbase: 3439700, 
+        capacity: 1496, 
+        winningBid: 3500000 
+    },{
         label: "e:HEV Z Play", 
         taxCategory: "hybrid_1300_1500", 
-        taxbase: 3699300, 
+        taxbase: 3665200, 
         capacity: 1496, 
         winningBid: 3500000 
     },{
         label: "e:HEV RS", 
         taxCategory: "hybrid_1300_1500", 
-        taxbase: 3748800, 
+        taxbase: 3830200, 
         capacity: 1496, 
         winningBid: 3400000 
     }],
