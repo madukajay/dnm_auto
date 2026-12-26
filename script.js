@@ -17,15 +17,15 @@ function getAuctionFee(winningBid) {
 
     // Calculate auction fee based on winning bid ranges
     if (winningBid < 2500000) {
-        return 300000;
+        return 302990;
     } else if (winningBid < 3000000) {
-        return 350000;
+        return 352990;
     } else if (winningBid < 3500000) {
-        return 400000;
+        return 402990;
     } else if (winningBid < 4000000) {
-        return 450000;
+        return 452990;
     } else {
-        return 500000;
+        return 502990;
     }
 }
 
@@ -813,7 +813,7 @@ function calculateAndDisplay() {
             { title: 'Area Cost (JPY)', value: AreaCost, isYen: true },
             { title: 'TT Deduction (LKR)', value: -TT, isYen: true },
             { title: 'CIF (JPY)', value: cif, isYen: true },
-            { title: 'Auction Fee (LKR)', value: auctionFee, isLKR: true },
+            { title: 'Auction Security Deposit (LKR)', value: auctionFee, isLKR: true },
             { title: 'CIF (LKR) - LC Amount', value: lkrCif, isLKR: true },
             { title: 'Bank Commission', value: bankCommission, isLKR: true },
             { title: 'TT Amount (LKR)', value: lkrTT, isLKR: true },
